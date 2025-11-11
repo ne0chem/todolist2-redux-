@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    { "id": "1", "title": "Убрать мусор" },
+    { "id": "2", "title": "Помыть полы" },
+    { "id": "3", "title": "Накормить кота" },
+    { "id": "4", "title": "Сходить в магазин" }
+  ],
+  "users": [
+    { "id": "1", "name": "Admin", "family": "Admin", "role": "admin" },
+    { "id": "2", "text": "User", "family": "user", "role": "user" }
+  ]
+}
